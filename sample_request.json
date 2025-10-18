@@ -1,0 +1,7 @@
+{
+  "goal": "Build and launch a Smart Task Planner MVP",
+  "constraints": { "deadlineDays": 7 },
+  "context": { "team": ["PM", "FE", "BE"] }
+}
+
+

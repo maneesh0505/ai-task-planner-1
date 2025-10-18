@@ -1,0 +1,14 @@
+### Health
+GET http://localhost:3000/health
+
+### Generate Plan (heuristic if no OPENAI_API_KEY)
+POST http://localhost:3000/api/plan
+Content-Type: application/json
+
+{
+  "goal": "Build and launch a Smart Task Planner MVP",
+  "constraints": { "deadlineDays": 7 },
+  "context": { "team": ["PM", "FE", "BE" ] }
+}
+
+
